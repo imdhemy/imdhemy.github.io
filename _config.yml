@@ -14,10 +14,11 @@
 # Site Settings
 # -------------------------------------------------------------------------------------------------
 title: Imdhemy
-email: your-email@example.com
+email: imdhemy@gmail.com
 description: |
-  I'm a software engineer and customer data expert focused on turning raw data into meaningful, actionable insights.
-  I work across the full customer data lifecycle, from clean data capture to behavior-aware models and decisions.
+  Pragmatic backend engineer focused on modernizing complex systems, reducing technical debt,
+  and improving reliability. I combine hands-on engineering with practical decisions that help
+  teams deliver quickly while maintaining quality.
 github:
   build_revision: "1.0.0"
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -64,8 +65,9 @@ jekyll-archives:
 author:
   name: Dhemy
   description: |
-    I'm a software engineer and customer data expert focused on turning raw data into meaningful, actionable insights.
-    I work across the full customer data lifecycle, from clean data capture to behavior-aware models and decisions.
+    Pragmatic backend engineer focused on modernizing complex systems, reducing technical debt,
+    and improving reliability. I combine hands-on engineering with practical decisions that help
+    teams deliver quickly while maintaining quality.
   avatar: /theme/images/avatar.jpeg
 
 # -------------------------------------------------------------------------------------------------
@@ -201,29 +203,3 @@ theme_comments:
     theme: "light"
     lang: "en"
     loading: "lazy"
-
-# -------------------------------------------------------------------------------------------------
-# Certificates
-# -------------------------------------------------------------------------------------------------
-certificates:
-  - title: "Collaborate Effectively for Professional Success"
-    issuer: "IBM"
-    issuer_logo: "theme/images/certificates/ibm.png"
-    issue_date: "November 5, 2025"
-    image: "theme/images/certificates/ibm-collaborate-effectively.png"
-    image_alt: "IBM Collaborate Effectively for Professional Success Certificate"
-    credential_url: "https://www.coursera.org/account/accomplishments/verify/UNWV7YPHWJ0G"
-  - title: "Domain Driven Design Made Easy"
-    issuer: "Educative"
-    issuer_logo: "theme/images/certificates/educative.svg"
-    issue_date: "May 19, 2026"
-    image: "theme/images/certificates/educative-ddd.png"
-    image_alt: "Educative Domain Driven Design Made Easy Certificate"
-    credential_url: "https://www.educative.io/verify-certificate/X7HQCQUVDH"
-  - title: "Distributed Systems for Practitioners"
-    issuer: "Educative"
-    issuer_logo: "theme/images/certificates/educative.svg"
-    issue_date: "May 28, 2026"
-    image: "theme/images/certificates/educative-distributed-systems.png"
-    image_alt: "Educative Distributed Systems for Practitioners Certificate"
-    credential_url: "https://www.educative.io/verify-certificate/DYZPFWATGY"
