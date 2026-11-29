@@ -4,25 +4,20 @@ title: About
 description: "Pragmatic software engineer, software artist, open-source maintainer, and technical leader who believes code should read like a story."
 ---
 
----
+<img src="/assets/img/about-dhemy.png" alt="A crocodile developer holding a coffee mug" style="float: right; width: 42%; max-width: 420px; margin: 0 0 1.5rem 2rem;" />
 
-I’m Mohamad Eldhemy, and I go by Dhemy.
+## Hi there 👋 I'm Dhemy
 
-I’m a software engineer and technical leader focused on backend systems, software design, and maintainable code. I write
-about software engineering, testing, distributed systems, and technical leadership.
+A pragmatic backend engineer with over a decade of experience modernizing complex systems, reducing technical debt,
+and improving reliability. I combine hands-on engineering with practical decisions that help teams deliver and maintain
+quality.
 
-Over the years, I’ve built backend systems, modernized legacy applications, designed distributed workflows, and led
-engineering teams.
+I build software through small steps, fast feedback, and human-centered engineering practices. I evolve software design
+through refactoring and continuous improvement, treating simplicity as something that takes effort to achieve. I
+collaborate with others and adapt plans based on feedback to deliver customer value.
 
-I also maintain several open-source PHP packages,
-including [Laravel In-App Purchases](https://github.com/imdhemy/laravel-in-app-purchases), [Google Play Billing](https://github.com/imdhemy/google-play-billing),
-and [App Store IAP](https://github.com/imdhemy/appstore-iap). Together, they have reached more than 3 million downloads.
-I have also [contributed to Laravel](https://github.com/laravel/framework/pull/45500).
+I take ownership of my craft, stay curious, and seek to understand problems deeply. I learn from experience, listen to
+different perspectives, and question assumptions. I pursue technical excellence through practical solutions, knowing
+that simple doesn't mean easy; it means less complex.
 
-Before software, I studied medicine at [Kasr Alainy](https://en.wikipedia.org/wiki/Qasr_El_Eyni_Hospital). I switched to
-computer science in 2011 and graduated in 2015, ranked first in my class.
-
-## Connect
-
-You can find me on [LinkedIn](https://www.linkedin.com/in/imdhemy/), [GitHub](https://github.com/imdhemy), or reach me
-by [email](mailto:imdhemy@gmail.com).
+<div style="clear: both;"></div>
