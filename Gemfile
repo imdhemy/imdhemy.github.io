@@ -6,7 +6,7 @@ source "https://rubygems.org"
 #
 # This is the version of Ruby you want to use.
 #
-ruby "4.0.0"
+ruby "4.0.10"
 
 # ------------------------------------------------------------------------------
 # Jekyll
