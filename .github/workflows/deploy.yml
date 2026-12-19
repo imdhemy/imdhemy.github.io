@@ -5,13 +5,15 @@ on:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: 📂 Checkout
         uses: actions/checkout@v7
 
       - name: 💎 setup ruby
         uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
 
       - name: 🔨 install dependencies & build site
         uses: limjh16/jekyll-action-ts@v2
